@@ -34,7 +34,8 @@
 
 ## 下载与运行
 
-- 直接运行仓库里的 [`dist/长截图工具.exe`](dist/长截图工具.exe) 即可，无需安装。
+- 直接运行仓库里的 [`dist/长截图工具.exe`](dist/长截图工具.exe)（Release 中文件名为 `LongShotTool.exe`，同一文件），无需安装。
+- 或到 [Releases](https://github.com/LIN666-LAB/long-screenshot-tool/releases/latest) 下载 `LongShotTool.exe`。
 - 系统要求：Windows 10 / 11，系统自带 .NET Framework 4.x（Win10/11 默认包含）。
 - 首次运行会创建配置与日志目录：`%APPDATA%\LongShotTool\`，保存目录、快捷键等配置在 `config.ini`。
 
